@@ -111,3 +111,8 @@ A production implementation would require substantially more: managed identity a
 ## Disclaimer
 
 This project is a portfolio/learning prototype, not a production-ready financial service or an endorsement of any specific DPI architecture.
+
+
+## Local welcome page
+
+Start the API with `uvicorn app.main:app --reload`, then visit `http://127.0.0.1:8000/` for the project overview or `/docs` for interactive endpoint documentation. The page uses synthetic examples only.
